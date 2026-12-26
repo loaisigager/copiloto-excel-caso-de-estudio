@@ -12,10 +12,10 @@ A chat next to Excel that cleans, analyzes and audits spreadsheets without a pai
 
 | Video | English | Español |
 |---|---|---|
-| Demo: cleanup, dashboard and interactive canvas (1 min 15 s) | [watch](media/videos/demo_en.mp4) | [ver](media/videos/demo_es.mp4) |
-| From a messy sheet to the monthly review: where each value comes from (1 min 45 s) | [watch](media/videos/auditoria_en.mp4) | [ver](media/videos/auditoria_es.mp4) |
-| From "not certified" to "certified": three months of sales in four requests (1 min 18 s) | [watch](media/videos/certificado_en.mp4) | [ver](media/videos/certificado_es.mp4) |
-| Two files, the same exam: one isn't certified, the other is (2 min 54 s) | [watch](media/videos/dos_casos_en.mp4) | [ver](media/videos/dos_casos_es.mp4) |
+| Demo: cleanup, dashboard and interactive canvas (1 min 15 s) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/demo_en.mp4) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/demo_es.mp4) |
+| From a messy sheet to the monthly review: where each value comes from (1 min 45 s) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/auditoria_en.mp4) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/auditoria_es.mp4) |
+| From "not certified" to "certified": three months of sales in four requests (1 min 18 s) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/certificado_en.mp4) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/certificado_es.mp4) |
+| Two files, the same exam: one isn't certified, the other is (2 min 54 s) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/dos_casos_en.mp4) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/dos_casos_es.mp4) |
 
 This is **test data**: the amounts are altered and the errors (duplicates, blanks, "N/A", extra spaces) were planted on purpose, so we know beforehand how many there are. Waiting times are sped up and marked ×N. The third video shows 18 checks because it was recorded before I added number 19, the one for values that stop appearing. The chat answers in the language of the question, Spanish or English; the animation above and some screenshots show it in Spanish.
 

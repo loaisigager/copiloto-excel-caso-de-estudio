@@ -12,10 +12,10 @@ Un chat junto a Excel que limpia, analiza y audita hojas de cálculo sin depende
 
 | Video | Español | English |
 |---|---|---|
-| Demo: limpieza, dashboard y lienzo interactivo (1 min 15 s) | [ver](media/videos/demo_es.mp4) | [watch](media/videos/demo_en.mp4) |
-| De una hoja sucia a la revisión del mes: de dónde sale cada valor (1 min 45 s) | [ver](media/videos/auditoria_es.mp4) | [watch](media/videos/auditoria_en.mp4) |
-| De «no certificado» a «certificado»: tres meses de ventas en cuatro pedidos (1 min 18 s) | [ver](media/videos/certificado_es.mp4) | [watch](media/videos/certificado_en.mp4) |
-| Dos archivos, un mismo examen: uno no se certifica y el otro sí (2 min 54 s) | [ver](media/videos/dos_casos_es.mp4) | [watch](media/videos/dos_casos_en.mp4) |
+| Demo: limpieza, dashboard y lienzo interactivo (1 min 15 s) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/demo_es.mp4) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/demo_en.mp4) |
+| De una hoja sucia a la revisión del mes: de dónde sale cada valor (1 min 45 s) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/auditoria_es.mp4) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/auditoria_en.mp4) |
+| De «no certificado» a «certificado»: tres meses de ventas en cuatro pedidos (1 min 18 s) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/certificado_es.mp4) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/certificado_en.mp4) |
+| Dos archivos, un mismo examen: uno no se certifica y el otro sí (2 min 54 s) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/dos_casos_es.mp4) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/dos_casos_en.mp4) |
 
 Son **datos de prueba**: los montos están alterados y los errores (repetidos, vacíos, «N/D», espacios de más) se pusieron a propósito, así se sabe de antemano cuántos hay. Las esperas están aceleradas y marcadas con ×N. El tercer video muestra 18 controles porque se grabó antes de agregar el número 19, el de los valores que dejan de aparecer.
 
