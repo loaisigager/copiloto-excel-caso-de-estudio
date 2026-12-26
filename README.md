@@ -18,8 +18,9 @@ https://github.com/user-attachments/assets/791b8054-8808-4a65-b479-2b11f934cec2
 | De una hoja sucia a la revisión del mes: de dónde sale cada valor (1 min 45 s) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/auditoria_es.mp4) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/auditoria_en.mp4) |
 | De «no certificado» a «certificado»: tres meses de ventas en cuatro pedidos (1 min 18 s) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/certificado_es.mp4) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/certificado_en.mp4) |
 | Dos archivos, un mismo examen: uno no se certifica y el otro sí (2 min 54 s) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/dos_casos_es.mp4) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/dos_casos_en.mp4) |
+| Sin atarse a ninguna tabla: qué lee Python antes de llamar al modelo, con cuatro libros distintos (5 min 27 s) | solo en inglés | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/cualquier_tabla_en.mp4) |
 
-Son **datos de prueba**: los montos están alterados y los errores (repetidos, vacíos, «N/D», espacios de más) se pusieron a propósito, así se sabe de antemano cuántos hay. Las esperas están aceleradas y marcadas con ×N. El tercer video muestra 18 controles porque se grabó antes de agregar el número 19, el de los valores que dejan de aparecer.
+Son **datos de prueba**: los montos están alterados y los errores (repetidos, vacíos, «N/D», espacios de más) se pusieron a propósito, así se sabe de antemano cuántos hay. Las esperas están aceleradas y marcadas con ×N. El tercer video muestra 18 controles porque se grabó antes de agregar el número 19, el de los valores que dejan de aparecer. El quinto usa otros cuatro libros, con datos sintéticos.
 
 ## El problema
 
@@ -58,7 +59,7 @@ flowchart LR
     I --> J
 ```
 
-1. **Contexto.** La app lee la tabla que rodea la celda activa y describe sus columnas. También busca relaciones que se cumplen en los datos, como `total = cantidad × precio`.
+1. **Contexto.** La app lee la tabla que rodea la celda activa y describe sus columnas. También busca relaciones que se cumplen en los datos, como `total = cantidad × precio`, y qué datos están copiados en varias filas, como el flete de un pedido repetido en cada una de sus líneas: sumarlo fila por fila lo contaría varias veces. Lo deduce de los datos, sin una lista de columnas escrita a mano.
 2. **Código.** El modelo contesta con pandas y con herramientas de hoja: colores, fórmulas, gráficos, tablas dinámicas, dashboard.
 3. **Ensayo.** El código corre sobre una copia en memoria. La app compara el antes y el después, y sabe exactamente qué celdas y filas cambiarían.
 4. **Decisión.** Las consultas se contestan al momento. Los cambios en la hoja esperan a que alguien pulse **Aplicar** o **Descartar**, con el código a la vista.

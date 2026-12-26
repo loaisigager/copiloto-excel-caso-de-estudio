@@ -18,8 +18,9 @@ https://github.com/user-attachments/assets/d5dab053-479e-4c62-a47b-9b587e322382
 | From a messy sheet to the monthly review: where each value comes from (1 min 45 s) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/auditoria_en.mp4) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/auditoria_es.mp4) |
 | From "not certified" to "certified": three months of sales in four requests (1 min 18 s) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/certificado_en.mp4) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/certificado_es.mp4) |
 | Two files, the same exam: one isn't certified, the other is (2 min 54 s) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/dos_casos_en.mp4) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/dos_casos_es.mp4) |
+| Not tied to any table: what Python reads before calling the model, on four different workbooks (5 min 27 s) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/cualquier_tabla_en.mp4) | English only |
 
-This is **test data**: the amounts are altered and the errors (duplicates, blanks, "N/A", extra spaces) were planted on purpose, so we know beforehand how many there are. Waiting times are sped up and marked ×N. The third video shows 18 checks because it was recorded before I added number 19, the one for values that stop appearing. The chat answers in the language of the question, Spanish or English; the animation above and some screenshots show it in Spanish.
+This is **test data**: the amounts are altered and the errors (duplicates, blanks, "N/A", extra spaces) were planted on purpose, so we know beforehand how many there are. Waiting times are sped up and marked ×N. The third video shows 18 checks because it was recorded before I added number 19, the one for values that stop appearing. The fifth uses four other workbooks, with synthetic data. The chat answers in the language of the question, Spanish or English; the animation above and some screenshots show it in Spanish.
 
 ## The problem
 
@@ -58,7 +59,7 @@ flowchart LR
     I --> J
 ```
 
-1. **Context.** The app reads the table around the active cell and describes its columns. It also looks for relationships that hold in the data, such as `total = quantity × price`.
+1. **Context.** The app reads the table around the active cell and describes its columns. It also looks for relationships that hold in the data, such as `total = quantity × price`, and for values copied across rows, such as an order's freight repeated on each of its lines: adding it row by row would count it several times. It works this out from the data, with no hand-written list of columns.
 2. **Code.** The model replies with pandas and with sheet tools: colors, formulas, charts, pivot tables, dashboard.
 3. **Dry run.** The code runs on an in-memory copy. The app compares before and after, so it knows exactly which cells and rows would change.
 4. **Decision.** Queries are answered right away. Changes to the sheet wait until someone clicks **Apply** or **Discard**, with the code available to read.
