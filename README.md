@@ -10,6 +10,8 @@ Un chat junto a Excel que limpia, analiza y audita hojas de cálculo sin depende
 
 ## Videos
 
+https://github.com/user-attachments/assets/791b8054-8808-4a65-b479-2b11f934cec2
+
 | Video | Español | English |
 |---|---|---|
 | Demo: limpieza, dashboard y lienzo interactivo (1 min 15 s) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/demo_es.mp4) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/demo_en.mp4) |
