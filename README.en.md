@@ -10,6 +10,8 @@ A chat next to Excel that cleans, analyzes and audits spreadsheets without a pai
 
 ## Videos
 
+https://github.com/user-attachments/assets/d5dab053-479e-4c62-a47b-9b587e322382
+
 | Video | English | Español |
 |---|---|---|
 | Demo: cleanup, dashboard and interactive canvas (1 min 15 s) | [watch](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/demo_en.mp4) | [ver](https://loaisigager.github.io/copiloto-excel-caso-de-estudio/media/videos/demo_es.mp4) |
